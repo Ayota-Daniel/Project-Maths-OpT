@@ -1,16 +1,23 @@
 import { TextAttributes } from "@opentui/core";
-import { useState } from "react";
 
 const HomeScreen = ({ navigate }: { navigate: (screen: string) => void }) => {
-  const [inputValue, setInputValue] = useState("Home");
   return (
-    <box alignItems="center" justifyContent="center" flexGrow={1}>
-      <box justifyContent="center" alignItems="center">
+    <box
+      alignItems="center"
+      justifyContent="flex-start"
+      paddingTop={2}
+      flexGrow={1}
+    >
+      <box justifyContent="center" alignItems="center" flexGrow={1}>
         <ascii-font font="block" text="Project Maths" />
         <text attributes={TextAttributes.BOLD}>
           Ready to challenge your Arithmetical skills ?
         </text>
-        <text marginTop={1} marginBottom={1}>
+        <text
+          attributes={TextAttributes.UNDERLINE}
+          marginTop={1}
+          marginBottom={1}
+        >
           Main Menu
         </text>
         <box
@@ -18,7 +25,6 @@ const HomeScreen = ({ navigate }: { navigate: (screen: string) => void }) => {
             width: 60,
             height: 10,
             marginBottom: 1,
-            // border: true,
           }}
         >
           <select

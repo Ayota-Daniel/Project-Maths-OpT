@@ -1,6 +1,11 @@
 const SkillPlus = ({ navigate }: { navigate: (screen: string) => void }) => {
   return (
-    <box alignItems="center" justifyContent="center" flexGrow={1}>
+    <box
+      alignItems="center"
+      justifyContent="flex-start"
+      paddingTop={2}
+      flexGrow={1}
+    >
       <ascii-font font="block" text="Skill+ Mode" />
     </box>
   );
